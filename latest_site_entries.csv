@@ -1,8 +1,8 @@
 "SiteName","date","title","link","error"
-"Apache Tomcat 10 Security Advisories","","","","Invalid date format"
 "Apache Tomcat 11 Security Advisories","","","","Invalid date format"
 "Apache Tomcat 9 Security Advisories","","","","Invalid date format"
 "PHP Security Releases","2025/12/18","PHP 8.1.34 Released!","https://www.php.net/news/2025-12-18-5/php-8-1-34-released",""
+"Apache Tomcat 10 Security Advisories","","","","Invalid date format"
 "SAP","2026/12/08","December Patch Day Security Notes","https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",""
 "Cisco","2026/12/21","Vulnerabilities in nginx Affecting Cisco Products: November 2026","https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",""
 "一太郎","","","","Invalid date format"
@@ -12,7 +12,6 @@
 "SKYSEA Client View","2026/12/14","Nettyにおける複数の脆弱性に関する注意喚起","https://www.skygroup.jp/security-info/news/261214.html",""
 "BarracudaAdvisories","2026/12/24","Microsoft IIS / ASP.NET Vulnerabilities","https://trust.barracuda.com/security/cve-2026-142748-NemesIIS",""
 "FFRI Security Info","2024/07/29","【重要】FFRI AMCにおける任意のコマンド実行可能な脆弱性について","https://www.ffri.jp/assets/files/other_docs/20240729.pdf",""
-"Google Chrome Releases","2026/12/18","Stable Channel Update for ChromeOS / ChromeOS Flex","https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",""
 "SonicWall","2026/12/17","SonicWall SMA 1000 Series Management API Authentication Bypass Vulnerability","https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",""
 "Mozilla Security Advisories","2026/12/15","MFSA 2026-142 Security Vulnerabilities fixed in Firefox 162.0.1","https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",""
 "Microsoft Edge Security Updates","","","","Invalid date format"
@@ -20,59 +19,33 @@
 "Microsoft Teams","2026/12/29","CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability","https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",""
 "Palo Alto","2026/12/24","PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)","https://security.paloaltonetworks.com/PAN-SA-2026-0006",""
 "Ivanti","2026/12/08","December 2026 Security Update","https://www.ivanti.com/blog/december-2026-security-update",""
-"ShareFile","2026/11/19","Some ShareFile customers may be experiencing issues with their ShareFile account","https://status.sharefile.com/incidents/73fnt3kpljqq",""
 "FORTINET","2026/12/14","SSHole password authentication bypass (CVE-2026-123158)","https://fortiguard.fortinet.com/psirt/FG-IR-26-297",""
-"WordPress","2026/11/18","WordPress 7.1.5 Release","https://wordpress.org/news/2026/11/wordpress-7-1-5-release/",""
+"ShareFile","2026/11/19","Some ShareFile customers may be experiencing issues with their ShareFile account","https://status.sharefile.com/incidents/73fnt3kpljqq",""
 "Apple","2026/12/21","iOS 27.3.1 and iPadOS 27.3.1","https://support.apple.com/en-us/150281",""
+"WordPress","2026/11/18","WordPress 7.1.5 Release","https://wordpress.org/news/2026/11/wordpress-7-1-5-release/",""
 "AtlassianAdvisories","","","","Invalid date format"
 "Android OS","","","","Invalid date format"
-"BIND","2026/12/29","Migrating from OpenDNSSEC to BIND 9","https://kb.isc.org/docs/migrating-from-opendnssec-to-bind-9",""
+"BIND","2026/12/30","Using Official ISC Packages for Kea","https://kb.isc.org/docs/isc-kea-packages",""
 "Oracle","2026/12/15","Oracle Critical Security Patch Update Advisory - December 2026","https://www.oracle.com/security-alerts/cspunov2026.html",""
-"ESET","2026/12/17","ESET Customer Advisory: Modules Review, November 2026","https://support-feed.eset.com/link/15370/17571765/ca9066",""
 "SolarWinds","","","","Invalid date format"
 "QNAP Systems","2026/11/13","QNAP Products Not Affected by SSHhole Vulnerability","https://www.qnap.com/en-us/security-advisory/QSA-26-21",""
-"NGINX","2026/12/10","njs-1.0.3","https://nginx.org/en/docs/njs/index.html",""
 "Proself","2026/12/21","Apache Tomcatの脆弱性(CVE-2026-136767)がProselfに与える影響について","https://www.proself.jp/information/186/",""
-"F5","2026/12/29","K000163939: BIG-IP iRule vulnerability CVE-2026-120285","https://my.f5.com/manage/s/article/K000163939?utm_source=f5support&utm_medium=RSS",""
-"PHPMailer GitHub","2026/12/28","Infinite loop and memory exhaustion in `base64EncodeWrapMB()` when untrusted header text is encoded with an ISO-2022 / JIS-family `CharSet`","https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-p23h-7qxh-jj2j",""
+"NGINX","2026/12/10","njs-1.0.3","https://nginx.org/en/docs/njs/index.html",""
+"ESET","2026/12/17","ESET Customer Advisory: Modules Review, November 2026","https://support-feed.eset.com/link/15370/17571765/ca9066",""
+"F5","2026/12/30","K000164799: PostgreSQL vulnerabilities CVE-2026-116304 and CVE-2026-116306","https://my.f5.com/manage/s/article/K000164799?utm_source=f5support&utm_medium=RSS",""
+"Joomla!","2026/12/01","[20261201] - Core - PHP object injection through file cache guard handling","https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html",""
 "MovableType","2026/12/22","[重要] Movable Type 9.3.3 / 9.0.13 / 8.8.9、Movable Type Premium 9.3.3 / 9.0.13 / 2.21 の提供を開始（セキュリティアップデート）","https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",""
+"PHPMailer GitHub","2026/12/28","Infinite loop and memory exhaustion in `base64EncodeWrapMB()` when untrusted header text is encoded with an ISO-2022 / JIS-family `CharSet`","https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-p23h-7qxh-jj2j",""
 "GNU C Library (glibc) Releases","","","","Invalid date format"
 "NTP Release","2024/05/25","4.2.8p18","https://www.ntp.org/support/securitynotice/4_2_8p18-release-announcement/",""
-"Postfix","","","","Invalid date format"
 "Citrix","","","","Message: 
 "
+"Postfix","","","","Invalid date format"
 "Broadcom VMware","","","","Message: 
+"
+"Broadcom Symantec","","","","Message: 
 "
 "Juniper","","","","Message: 
 "
 "netgear","","","","Message: 
-"
-"Broadcom Symantec","","","","Message: timeout: Timed out receiving message from renderer: 59.860
-  (Session info: chrome=159.0.8154.58)
-Stacktrace:
-#0 0x562b2a844eaa <unknown>
-#1 0x562b2a088b15 <unknown>
-#2 0x562b2a07875d <unknown>
-#3 0x562b2a0784ce <unknown>
-#4 0x562b2a076a6b <unknown>
-#5 0x562b2a076fef <unknown>
-#6 0x562b2a0828c6 <unknown>
-#7 0x562b2a093b30 <unknown>
-#8 0x562b2a077927 <unknown>
-#9 0x562b2a077648 <unknown>
-#10 0x562b2a0939fd <unknown>
-#11 0x562b2a1064e1 <unknown>
-#12 0x562b2a0c1ec7 <unknown>
-#13 0x562b2a0c11df <unknown>
-#14 0x562b2a0c1cb1 <unknown>
-#15 0x562b2a7ff47c <unknown>
-#16 0x562b2a8075fb <unknown>
-#17 0x562b2a7f0968 <unknown>
-#18 0x562b2a80822e <unknown>
-#19 0x562b2a7d88e9 <unknown>
-#20 0x562b2a82f758 <unknown>
-#21 0x562b2a82f8f9 <unknown>
-#22 0x562b2a84353e <unknown>
-#23 0x7ffab70abf2b <unknown>
-#24 0x7ffab713f65c <unknown>
 "
