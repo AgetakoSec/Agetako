@@ -1,443 +1,443 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>脆弱性情報の更新確認RSS</title><link>https://AgetakoSec.github.io/vulnerability-update-rss/rss.xml</link><description>特定の脆弱性情報の更新情報</description><atom:link href="https://AgetakoSec.github.io/vulnerability-update-rss/rss.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Fri, 01 Jan 2027 17:06:39 +0000</lastBuildDate><item><title>"Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>脆弱性情報の更新確認RSS</title><link>https://AgetakoSec.github.io/vulnerability-update-rss/rss.xml</link><description>特定の脆弱性情報の更新情報</description><atom:link href="https://AgetakoSec.github.io/vulnerability-update-rss/rss.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Fri, 01 Jan 2027 22:47:44 +0000</lastBuildDate><item><title>"CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-141908
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-56172
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-62783
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Golden Gate 27.3.1"</title><link>https://support.apple.com/en-us/150285</link><description>""
+**CVE:** CVE-2026-71352
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
 
-**CVE:** CVE-2026-114015, CVE-2026-145443
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-155251
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-62801
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-142746
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-108403
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND package formats"</title><link>https://kb.isc.org/docs/bind-package-formats</link><description>""ISC offers our BIND releases in several different package formats. The package format is independent of the edition and branch. Both editions, and all current branches, see packages built in a variety of formats. Pre-built binary packages The most common form of software distribution in today's world is with pre-built packages (also called binary packages). Such packages are easier to install and consistent across all deployments, but must be built separately for each host platform. ISC provid ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119825 Win32k Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-119825
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-141702
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-83830
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-87709
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-71336
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-111294
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iOS 18.7.13 and iPadOS 18.7.13"</title><link>https://support.apple.com/en-us/150283</link><description>""
-
-**CVE:** CVE-2026-114015
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69841
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Tahoe 26.7.5"</title><link>https://support.apple.com/en-us/150286</link><description>""
-
-**CVE:** CVE-2026-114015
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Vulnerabilities in nginx Affecting Cisco Products: November 2026"</title><link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</link><description>""
-
-**CVE:** CVE-2026-123634, CVE-2026-123007, CVE-2026-121810, CVE-2026-123633, CVE-2026-113425
-**CVSS Score:** 8.1</description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Migrating from OpenDNSSEC to BIND 9"</title><link>https://kb.isc.org/docs/migrating-from-opendnssec-to-bind-9</link><description>""With OpenDNSSEC reaching End-of-Life, this article aims to help with the transition to BIND 9 for those who wish to do so. In BIND 9, you can configure a DNSSEC Key and Signing Policy (KASP), allowing you to specify all DNSSEC signing behavior in one place. This is the same approach as with OpenDNSSEC. Migrating should be relatively straightforward. It consists of the following steps: updating your configuration, putting the OpenDNSSEC settings into named.conf importing keys, generating key fil ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-62701
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-119829
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"ISC Packages for BIND 9"</title><link>https://kb.isc.org/docs/isc-packages-for-bind-9</link><description>""ISC offers pre-built binary packages for BIND 9 to help make operator deployments easier. There are a number of benefits to using ISC packages. We offer several different package formats, including RPM (Red Hat) and deb/APT (Debian/Ubuntu). Different combinations of package format, branch, and edition are available. For ISC support subscribers, private repositories allow security updates to be obtained earlier. Supported platforms Please note that ISC only provides packages for operating sy ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-54115
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69368
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-96912
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-96016
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Microsoft Edge Security Updates"</title><link>https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security#december-21-2026</link><description>"Microsoft released the latest Microsoft Edge for iOS (Version 159.0.4402.70) which incorporates the latest Security Updates of the Chromium project. For more information, see the Security Update Guide."
-
-**CVE:** CVE-2026-66310, CVE-2025-62223, CVE-2025-47963, CVE-2022-23258, CVE-2025-21399, CVE-2026-66311, CVE-2024-21326, CVE-2023-38173, CVE-2021-36929, CVE-2021-21224, CVE-2026-40416, CVE-2024-30055, CVE-2024-5274, CVE-2023-36562, CVE-2022-3723, CVE-2025-47964, CVE-2026-45495, CVE-2026-0385, CVE-2021-36928, CVE-2024-26196, CVE-2022-1096, CVE-2024-26247, CVE-2023-29350, CVE-2025-26643, CVE-2023-36022, CVE-2026-41107, CVE-2025-21185, CVE-2023-36026, CVE-2024-20675, CVE-2023-36735, CVE-2023-29345, CVE-2022-26895, CVE-2022-21930, CVE-2025-21404, CVE-2026-66321, CVE-2025-21401, CVE-2025-21253, CVE-2024-29057, CVE-2022-26894, CVE-2026-66316, CVE-2021-38641, CVE-2022-2294, CVE-2023-35392, CVE-2026-3909, CVE-2024-43578, CVE-2021-38642, CVE-2026-2441, CVE-2021-26436, CVE-2021-33741, CVE-2024-2883, CVE-2023-36878, CVE-2022-35796, CVE-2022-2856, CVE-2025-29834, CVE-2021-30632, CVE-2026-33118, CVE-2021-30633, CVE-2026-85046, CVE-2024-41879, CVE-2022-30192, CVE-2023-4863, CVE-2021-36931, CVE-2026-66326, CVE-2025-4664, CVE-2025-10585, CVE-2024-29049, CVE-2021-37975, CVE-2022-29144, CVE-2021-43220, CVE-2022-33680, CVE-2023-2033, CVE-2024-43579, CVE-2021-30551, CVE-2021-21220, CVE-2025-21342, CVE-2022-26908, CVE-2021-30554, CVE-2024-38219, CVE-2024-39379, CVE-2022-23263, CVE-2024-49025, CVE-2026-66324, CVE-2024-38208, CVE-2022-29146, CVE-2022-21954, CVE-2023-2136, CVE-2024-49041, CVE-2023-38157, CVE-2022-24475, CVE-2024-30057, CVE-2026-66315, CVE-2024-30056, CVE-2024-29986, CVE-2026-11645, CVE-2024-38218, CVE-2021-43221, CVE-2026-0102, CVE-2023-35618, CVE-2022-29147, CVE-2023-21795, CVE-2023-21796, CVE-2023-36887, CVE-2022-24523, CVE-2023-36029, CVE-2026-65802, CVE-2024-20721, CVE-2025-49713, CVE-2023-36559, CVE-2023-36883, CVE-2026-85892, CVE-2024-26192, CVE-2023-28286, CVE-2024-43489, CVE-2024-21382, CVE-2024-43595, CVE-2023-3079, CVE-2024-38207, CVE-2024-38222, CVE-2021-38000, CVE-2020-16009, CVE-2024-4671, CVE-2024-21423, CVE-2022-4135, CVE-2023-33143, CVE-2025-6558, CVE-2024-38103, CVE-2025-21279, CVE-2021-31937, CVE-2024-38093, CVE-2024-21336, CVE-2023-28261, CVE-2022-33636, CVE-2020-6418, CVE-2024-26163, CVE-2023-21775, CVE-2021-21206, CVE-2021-36930, CVE-2021-37976, CVE-2024-38082, CVE-2022-23262, CVE-2026-42838, CVE-2025-29796, CVE-2023-36727, CVE-2023-28284, CVE-2023-21794, CVE-2023-23374, CVE-2026-66323, CVE-2021-30563, CVE-2022-26899, CVE-2023-38174, CVE-2026-66317, CVE-2023-38158, CVE-2025-13223, CVE-2022-21931, CVE-2024-4761, CVE-2025-21408, CVE-2026-66798, CVE-2023-28301, CVE-2021-42308, CVE-2022-26905, CVE-2022-30128, CVE-2021-21166, CVE-2023-29334, CVE-2020-16017, CVE-2025-21283, CVE-2022-23264, CVE-2022-26912, CVE-2024-21383, CVE-2024-43580, CVE-2026-45492, CVE-2023-36008, CVE-2023-36888, CVE-2022-33649, CVE-2021-38669, CVE-2022-33639, CVE-2021-24113, CVE-2023-44323, CVE-2026-5281, CVE-2024-21399, CVE-2022-30127, CVE-2024-49023, CVE-2023-5217, CVE-2026-125350, CVE-2022-44708, CVE-2023-36024, CVE-2023-29354, CVE-2023-0941, CVE-2024-20709, CVE-2024-26167, CVE-2024-43472, CVE-2025-5419, CVE-2025-47182, CVE-2024-38083, CVE-2025-29825, CVE-2023-6345, CVE-2026-72984, CVE-2022-23261, CVE-2026-21223, CVE-2024-30058, CVE-2024-38156, CVE-2022-33638, CVE-2022-3075, CVE-2020-16013, CVE-2026-26133, CVE-2025-60711, CVE-2026-72970, CVE-2023-38187, CVE-2024-43566, CVE-2023-33145, CVE-2020-15999, CVE-2021-4102, CVE-2022-4262, CVE-2024-0519, CVE-2025-29795, CVE-2024-43587, CVE-2024-29987, CVE-2021-34475, CVE-2026-66318, CVE-2022-0609, CVE-2024-4947, CVE-2026-66314, CVE-2020-1195, CVE-2026-66312, CVE-2024-7965, CVE-2021-34506, CVE-2025-25000, CVE-2023-36027, CVE-2022-26909, CVE-2022-41035, CVE-2025-21262, CVE-2024-21337, CVE-2026-87491, CVE-2022-26900, CVE-2024-26188, CVE-2021-26439, CVE-2021-21193, CVE-2026-66313, CVE-2024-29991, CVE-2022-21929, CVE-2023-36787, CVE-2025-24201, CVE-2024-21388, CVE-2021-38003, CVE-2022-22021, CVE-2023-36880, CVE-2026-33119, CVE-2022-41115, CVE-2024-38210, CVE-2022-44688, CVE-2026-45494, CVE-2023-7024, CVE-2021-31982, CVE-2024-38221, CVE-2023-21719, CVE-2024-49054, CVE-2026-62904, CVE-2023-36034, CVE-2024-7971, CVE-2024-29981, CVE-2023-21720, CVE-2021-21148, CVE-2024-43496, CVE-2024-43596, CVE-2023-36741, CVE-2023-24935, CVE-2022-1364, CVE-2021-37973, CVE-2026-66322, CVE-2025-47967, CVE-2024-21387, CVE-2024-26246, CVE-2026-70341, CVE-2022-26891, CVE-2026-58616, CVE-2025-2783, CVE-2026-3910, CVE-2022-38012, CVE-2026-65804, CVE-2026-66325, CVE-2025-6554, CVE-2025-21267, CVE-2025-53791, CVE-2022-21970, CVE-2024-38209, CVE-2020-1341, CVE-2023-36014, CVE-2024-21385, CVE-2025-47181, CVE-2024-43577
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2018-8256
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70294 Win32k Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-61939
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70294 Win32k Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294</link><description>""Updated an acknowledgement. This is an informational change only.""
 
 **CVE:** CVE-2026-70294
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-72982
 **CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675</link><description>""Updated an acknowledgement. This is an informational change only.""
 
 **CVE:** CVE-2026-69675
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-76163: named aborts on a TKEY query when the user configuration has no global options statement"</title><link>https://kb.isc.org/docs/cve-2026-76163</link><description>""CVE: CVE-2026-76163 Title: named aborts on a TKEY query when the user configuration has no global options statement Document version: 2.0 Posting date: 16 September 2026 Program impacted: BIND 9 Versions affected: BIND 9.20.0 -&gt; 9.20.27 9.21.0 -&gt; 9.21.25 BIND Supported Preview Edition 9.20.9-S1 -&gt; 9.20.27-S1 Severity: High Exploitable: Remotely Description: If BIND is loaded with a named.conf file that contains no global options block, an attacker can send a query of QTYPE TKEY which may cau ...""
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
 
-**CVE:** CVE-2026-76163
-**CVSS Score:** 7.5</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-155248
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-122560
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-88134
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-69619
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-69283
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-85809
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iPadOS 17.7.12"</title><link>https://support.apple.com/en-us/150284</link><description>""
+**CVE:** CVE-2026-71334
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-153241
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Obtaining download access tokens"</title><link>https://kb.isc.org/docs/download-tokens</link><description>""Background ISC support subscribers get several benefits, including early access to security fixes. These resources are stored behind URLs protected with customer-specific access tokens. When accessing these resources, you need to substitute your access token in the download URLs. More information on this process is provided in the download instructions for individual products. Procedure Log in to your account on the ISC support portal at https://support.isc.org/ Click Customer Info in the me ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-70054
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69314
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-141702
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-153237
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"HPESBHF05206 rev.1 - HPE Cray EX Supercomputers, NVIDIA GB200/GB300 NVL72 by HP Remote Code Execution Vulnerability"</title><link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05206en_us&amp;docLocale=en_US</link><description>""HPESBHF05206 rev.1 - HPE Cray EX Supercomputers, NVIDIA GB200/GB300 NVL72 by HP Remote Code Execution Vulnerability""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69372 Windows Network File System Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69372
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-72940
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62783
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69918
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69582
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155244
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Why use ISC packages?"</title><link>https://kb.isc.org/docs/why-isc-packages</link><description>""Since ISC software is open source, many operating systems projects package ISC software as part of their software distribution. However, ISC also offers our own packagings of our software, including public distribution and package repositories. We feel these packages offer some unique advantages over that shipped with the distribution, detailed below. We do not argue one way is always right — choice is good, and the choice is up to you. Benefits for all For subscribers and non-customers alike, ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-122920
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Infinite loop and memory exhaustion in `base64EncodeWrapMB()` when untrusted header text is encoded with an ISO-2022 / JIS-family `CharSet`"</title><link>https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-p23h-7qxh-jj2j</link><description>""
+
+**CVE:** 
+**CVSS Score:** 5.9</description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-71336
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69342
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69266
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155256
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69510
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-83634
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-85814
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155247
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69577
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND editions"</title><link>https://kb.isc.org/docs/bind-editions</link><description>""BIND is available in two editions: The open source edition, and the -S edition. The -S edition has additional features not available as open source. Edition is independent of branch and package format. The open source edition is available in stable and development branches. Both editions are available in a variety of package formats. Open source edition BIND is open source software. The source code that is used to build BIND is freely available. Anyone can obtain it and modify it and share ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69301
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-50485
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69591
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69470
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Microsoft IIS / ASP.NET Vulnerabilities"</title><link>https://trust.barracuda.com/security/cve-2026-142748-NemesIIS</link><description>""
+
+**CVE:** CVE-2026-142748, CVE-2026-145705, CVE-2026-105519
+**CVSS Score:** 9.8</description><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Microsoft Edge Security Updates"</title><link>https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security#december-21-2026</link><description>"Microsoft released the latest Microsoft Edge for iOS (Version 159.0.4402.70) which incorporates the latest Security Updates of the Chromium project. For more information, see the Security Update Guide."
+
+**CVE:** CVE-2024-49054, CVE-2024-21383, CVE-2022-1096, CVE-2022-21929, CVE-2023-44323, CVE-2025-24201, CVE-2024-43587, CVE-2024-43596, CVE-2022-26912, CVE-2024-2883, CVE-2021-30632, CVE-2022-30127, CVE-2026-66318, CVE-2024-38208, CVE-2024-0519, CVE-2025-25000, CVE-2023-21795, CVE-2026-0102, CVE-2021-21220, CVE-2021-34506, CVE-2023-36014, CVE-2023-28301, CVE-2022-29146, CVE-2023-3079, CVE-2021-38003, CVE-2021-21166, CVE-2022-4262, CVE-2025-47967, CVE-2026-70341, CVE-2024-29987, CVE-2026-66312, CVE-2026-2441, CVE-2024-43489, CVE-2024-38221, CVE-2023-38157, CVE-2026-42838, CVE-2021-43221, CVE-2021-38000, CVE-2024-20721, CVE-2023-29334, CVE-2025-21267, CVE-2024-38218, CVE-2026-66313, CVE-2026-33119, CVE-2024-38103, CVE-2024-26163, CVE-2023-36029, CVE-2023-35618, CVE-2025-21185, CVE-2024-21387, CVE-2024-29981, CVE-2023-21775, CVE-2026-40416, CVE-2021-30563, CVE-2021-38642, CVE-2026-66317, CVE-2024-4671, CVE-2022-21931, CVE-2025-49713, CVE-2023-36559, CVE-2021-21224, CVE-2024-30058, CVE-2026-66325, CVE-2026-26133, CVE-2025-29834, CVE-2024-26192, CVE-2023-36727, CVE-2021-30554, CVE-2024-21337, CVE-2020-15999, CVE-2022-2856, CVE-2024-20675, CVE-2025-6554, CVE-2024-7965, CVE-2025-29796, CVE-2023-36562, CVE-2023-36887, CVE-2022-33649, CVE-2026-45494, CVE-2024-5274, CVE-2022-4135, CVE-2024-43595, CVE-2021-37976, CVE-2023-36735, CVE-2024-30056, CVE-2024-30055, CVE-2026-85046, CVE-2023-33145, CVE-2026-66311, CVE-2026-65802, CVE-2023-36787, CVE-2022-23262, CVE-2022-23263, CVE-2021-31937, CVE-2021-21148, CVE-2026-66326, CVE-2024-38156, CVE-2024-38093, CVE-2022-41115, CVE-2023-23374, CVE-2021-24113, CVE-2023-7024, CVE-2025-21399, CVE-2021-36930, CVE-2022-23264, CVE-2025-47964, CVE-2021-26439, CVE-2020-16017, CVE-2020-6418, CVE-2026-11645, CVE-2025-21279, CVE-2024-43579, CVE-2022-35796, CVE-2023-29354, CVE-2024-43577, CVE-2023-24935, CVE-2025-29795, CVE-2024-26188, CVE-2022-3075, CVE-2025-21342, CVE-2024-26196, CVE-2025-21283, CVE-2023-28286, CVE-2024-38083, CVE-2021-36931, CVE-2025-53791, CVE-2026-3909, CVE-2022-21970, CVE-2025-47963, CVE-2020-16013, CVE-2025-60711, CVE-2022-41035, CVE-2024-49041, CVE-2024-43472, CVE-2024-49025, CVE-2021-36928, CVE-2026-66798, CVE-2025-62223, CVE-2024-38207, CVE-2024-21423, CVE-2023-29345, CVE-2021-38641, CVE-2022-29144, CVE-2022-26905, CVE-2020-1195, CVE-2026-62904, CVE-2024-38210, CVE-2025-21262, CVE-2026-66324, CVE-2023-21719, CVE-2026-66322, CVE-2022-33680, CVE-2023-35392, CVE-2026-66316, CVE-2023-36008, CVE-2025-21253, CVE-2022-33636, CVE-2026-85892, CVE-2022-26909, CVE-2025-6558, CVE-2023-36880, CVE-2021-21206, CVE-2021-36929, CVE-2022-21954, CVE-2021-30633, CVE-2026-125350, CVE-2022-26895, CVE-2025-10585, CVE-2025-2783, CVE-2022-30192, CVE-2022-26908, CVE-2024-26247, CVE-2024-29057, CVE-2023-5217, CVE-2023-2136, CVE-2021-37975, CVE-2022-44708, CVE-2021-4102, CVE-2024-7971, CVE-2022-3723, CVE-2023-29350, CVE-2021-42308, CVE-2024-38209, CVE-2023-36034, CVE-2021-37973, CVE-2025-47182, CVE-2021-33741, CVE-2025-21401, CVE-2024-43580, CVE-2024-20709, CVE-2020-16009, CVE-2026-33118, CVE-2026-66315, CVE-2026-66314, CVE-2024-43566, CVE-2026-45495, CVE-2024-29049, CVE-2024-21336, CVE-2026-5281, CVE-2023-6345, CVE-2025-47181, CVE-2023-36026, CVE-2023-36027, CVE-2023-36883, CVE-2025-29825, CVE-2022-33639, CVE-2023-36022, CVE-2024-38222, CVE-2023-21720, CVE-2022-2294, CVE-2023-38173, CVE-2025-13223, CVE-2024-21382, CVE-2023-21796, CVE-2026-21223, CVE-2025-5419, CVE-2022-1364, CVE-2026-66323, CVE-2024-4761, CVE-2024-49023, CVE-2024-29986, CVE-2023-36888, CVE-2023-33143, CVE-2023-38187, CVE-2022-22021, CVE-2022-30128, CVE-2022-26891, CVE-2022-26900, CVE-2021-21193, CVE-2022-33638, CVE-2024-21388, CVE-2023-28284, CVE-2022-29147, CVE-2021-43220, CVE-2021-26436, CVE-2024-21385, CVE-2021-34475, CVE-2023-2033, CVE-2026-0385, CVE-2022-24475, CVE-2026-65804, CVE-2024-4947, CVE-2024-41879, CVE-2023-21794, CVE-2022-23258, CVE-2025-21408, CVE-2023-0941, CVE-2022-26899, CVE-2026-41107, CVE-2022-0609, CVE-2025-26643, CVE-2022-21930, CVE-2024-21399, CVE-2023-36741, CVE-2024-39379, CVE-2024-26167, CVE-2024-29991, CVE-2024-26246, CVE-2021-31982, CVE-2026-3910, CVE-2023-38174, CVE-2026-72970, CVE-2022-44688, CVE-2026-72984, CVE-2021-38669, CVE-2023-38158, CVE-2023-36878, CVE-2024-38219, CVE-2021-30551, CVE-2020-1341, CVE-2024-43496, CVE-2023-4863, CVE-2025-21404, CVE-2026-58616, CVE-2025-4664, CVE-2026-66321, CVE-2022-38012, CVE-2023-28261, CVE-2024-21326, CVE-2024-38082, CVE-2022-26894, CVE-2024-30057, CVE-2022-24523, CVE-2026-87491, CVE-2026-66310, CVE-2024-43578, CVE-2022-23261, CVE-2023-36024, CVE-2026-45492
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69447
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70127 WindowsDomain Name Service Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-70127
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155252
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND subscriber setup for deb/APT platforms"</title><link>https://kb.isc.org/docs/bind-subscriber-apt</link><description>""ISC support subscribers can follow this procedure to set-up their servers to automatically install and update BIND software on their APT-based systems (Debian, Ubuntu). The procedure for RPM-based systems (Red Hat Enterprise Linux and derivatives) is slightly different. Support subscribers only These private repositories are available only to ISC support subscribers (paying customers). Public repositories are also available for operators without a subscription agreement. This replaces distrib ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-88115
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Microsoft Edge Security Updates"</title><link>https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security#december-21st-2026</link><description>"Microsoft released the latest Microsoft Edge for Stable (Version 159.0.4402.78) which incorporates the latest Security Updates of the Chromium project. For more information, see the Security Update Guide."
+
+**CVE:** CVE-2024-49054, CVE-2024-21383, CVE-2022-1096, CVE-2022-21929, CVE-2023-44323, CVE-2025-24201, CVE-2024-43587, CVE-2024-43596, CVE-2022-26912, CVE-2024-2883, CVE-2021-30632, CVE-2022-30127, CVE-2026-66318, CVE-2024-38208, CVE-2024-0519, CVE-2025-25000, CVE-2023-21795, CVE-2026-0102, CVE-2021-21220, CVE-2021-34506, CVE-2023-36014, CVE-2023-28301, CVE-2022-29146, CVE-2023-3079, CVE-2021-38003, CVE-2021-21166, CVE-2022-4262, CVE-2025-47967, CVE-2026-70341, CVE-2024-29987, CVE-2026-66312, CVE-2026-2441, CVE-2024-43489, CVE-2024-38221, CVE-2023-38157, CVE-2026-42838, CVE-2021-43221, CVE-2021-38000, CVE-2024-20721, CVE-2023-29334, CVE-2025-21267, CVE-2024-38218, CVE-2026-66313, CVE-2026-33119, CVE-2024-38103, CVE-2024-26163, CVE-2023-36029, CVE-2023-35618, CVE-2025-21185, CVE-2024-21387, CVE-2024-29981, CVE-2023-21775, CVE-2026-40416, CVE-2021-30563, CVE-2021-38642, CVE-2026-66317, CVE-2024-4671, CVE-2022-21931, CVE-2025-49713, CVE-2023-36559, CVE-2021-21224, CVE-2024-30058, CVE-2026-66325, CVE-2026-26133, CVE-2025-29834, CVE-2024-26192, CVE-2023-36727, CVE-2021-30554, CVE-2024-21337, CVE-2020-15999, CVE-2022-2856, CVE-2024-20675, CVE-2025-6554, CVE-2024-7965, CVE-2025-29796, CVE-2023-36562, CVE-2023-36887, CVE-2022-33649, CVE-2026-45494, CVE-2024-5274, CVE-2022-4135, CVE-2024-43595, CVE-2021-37976, CVE-2023-36735, CVE-2024-30056, CVE-2024-30055, CVE-2026-85046, CVE-2023-33145, CVE-2026-66311, CVE-2026-65802, CVE-2023-36787, CVE-2022-23262, CVE-2022-23263, CVE-2021-31937, CVE-2021-21148, CVE-2026-66326, CVE-2024-38156, CVE-2024-38093, CVE-2022-41115, CVE-2023-23374, CVE-2021-24113, CVE-2023-7024, CVE-2025-21399, CVE-2021-36930, CVE-2022-23264, CVE-2025-47964, CVE-2021-26439, CVE-2020-16017, CVE-2020-6418, CVE-2026-11645, CVE-2025-21279, CVE-2024-43579, CVE-2022-35796, CVE-2023-29354, CVE-2024-43577, CVE-2023-24935, CVE-2025-29795, CVE-2024-26188, CVE-2022-3075, CVE-2025-21342, CVE-2024-26196, CVE-2025-21283, CVE-2023-28286, CVE-2024-38083, CVE-2021-36931, CVE-2025-53791, CVE-2026-3909, CVE-2022-21970, CVE-2025-47963, CVE-2020-16013, CVE-2025-60711, CVE-2022-41035, CVE-2024-49041, CVE-2024-43472, CVE-2024-49025, CVE-2021-36928, CVE-2026-66798, CVE-2025-62223, CVE-2024-38207, CVE-2024-21423, CVE-2023-29345, CVE-2021-38641, CVE-2022-29144, CVE-2022-26905, CVE-2020-1195, CVE-2026-62904, CVE-2024-38210, CVE-2025-21262, CVE-2026-66324, CVE-2023-21719, CVE-2026-66322, CVE-2022-33680, CVE-2023-35392, CVE-2026-66316, CVE-2023-36008, CVE-2025-21253, CVE-2022-33636, CVE-2026-85892, CVE-2022-26909, CVE-2025-6558, CVE-2023-36880, CVE-2021-21206, CVE-2021-36929, CVE-2022-21954, CVE-2021-30633, CVE-2026-125350, CVE-2022-26895, CVE-2025-10585, CVE-2025-2783, CVE-2022-30192, CVE-2022-26908, CVE-2024-26247, CVE-2024-29057, CVE-2023-5217, CVE-2023-2136, CVE-2021-37975, CVE-2022-44708, CVE-2021-4102, CVE-2024-7971, CVE-2022-3723, CVE-2023-29350, CVE-2021-42308, CVE-2024-38209, CVE-2023-36034, CVE-2021-37973, CVE-2025-47182, CVE-2021-33741, CVE-2025-21401, CVE-2024-43580, CVE-2024-20709, CVE-2020-16009, CVE-2026-33118, CVE-2026-66315, CVE-2026-66314, CVE-2024-43566, CVE-2026-45495, CVE-2024-29049, CVE-2024-21336, CVE-2026-5281, CVE-2023-6345, CVE-2025-47181, CVE-2023-36026, CVE-2023-36027, CVE-2023-36883, CVE-2025-29825, CVE-2022-33639, CVE-2023-36022, CVE-2024-38222, CVE-2023-21720, CVE-2022-2294, CVE-2023-38173, CVE-2025-13223, CVE-2024-21382, CVE-2023-21796, CVE-2026-21223, CVE-2025-5419, CVE-2022-1364, CVE-2026-66323, CVE-2024-4761, CVE-2024-49023, CVE-2024-29986, CVE-2023-36888, CVE-2023-33143, CVE-2023-38187, CVE-2022-22021, CVE-2022-30128, CVE-2022-26891, CVE-2022-26900, CVE-2021-21193, CVE-2022-33638, CVE-2024-21388, CVE-2023-28284, CVE-2022-29147, CVE-2021-43220, CVE-2021-26436, CVE-2024-21385, CVE-2021-34475, CVE-2023-2033, CVE-2026-0385, CVE-2022-24475, CVE-2026-65804, CVE-2024-4947, CVE-2024-41879, CVE-2023-21794, CVE-2022-23258, CVE-2025-21408, CVE-2023-0941, CVE-2022-26899, CVE-2026-41107, CVE-2022-0609, CVE-2025-26643, CVE-2022-21930, CVE-2024-21399, CVE-2023-36741, CVE-2024-39379, CVE-2024-26167, CVE-2024-29991, CVE-2024-26246, CVE-2021-31982, CVE-2026-3910, CVE-2023-38174, CVE-2026-72970, CVE-2022-44688, CVE-2026-72984, CVE-2021-38669, CVE-2023-38158, CVE-2023-36878, CVE-2024-38219, CVE-2021-30551, CVE-2020-1341, CVE-2024-43496, CVE-2023-4863, CVE-2025-21404, CVE-2026-58616, CVE-2025-4664, CVE-2026-66321, CVE-2022-38012, CVE-2023-28261, CVE-2024-21326, CVE-2024-38082, CVE-2022-26894, CVE-2024-30057, CVE-2022-24523, CVE-2026-87491, CVE-2026-66310, CVE-2024-43578, CVE-2022-23261, CVE-2023-36024, CVE-2026-45492
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-83895
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69532
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69841
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-85365
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-96912
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155255
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69618
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Tahoe 26.7.5"</title><link>https://support.apple.com/en-us/150286</link><description>""
 
 **CVE:** CVE-2026-114015
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-69386
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-69619
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-69720
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834</link><description>""Updated an acknowledgement. This is an informational change only.""
+**CVE:** CVE-2026-83685
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018</link><description>""Updated an acknowledgement. This is an informational change only.""
 
-**CVE:** CVE-2026-85834
+**CVE:** CVE-2026-84018
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"ISC Packages for BIND 9"</title><link>https://kb.isc.org/docs/isc-packages-for-bind-9</link><description>""ISC offers pre-built binary packages for BIND 9 to help make operator deployments easier. There are a number of benefits to using ISC packages. We offer several different package formats, including RPM (Red Hat) and deb/APT (Debian/Ubuntu). Different combinations of package format, branch, and edition are available. For ISC support subscribers, private repositories allow security updates to be obtained earlier. Supported platforms Please note that ISC only provides packages for operating sy ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69875
 **CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iOS 27.3.1 and iPadOS 27.3.1"</title><link>https://support.apple.com/en-us/150281</link><description>""
 
-**CVE:** CVE-2026-145459, CVE-2026-114015, CVE-2026-145443
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND package names"</title><link>https://kb.isc.org/docs/bind-package-names</link><description>""For ISC BIND, the naming conventions used for packages, repositories, and distribution servers can vary by platform and distribution channel. People working with multiple platforms may find the following tables useful. Subscriber repository names Format Variant Repository name RPM Stable bind RPM -S bind-9-20-sub RPM Development bind-dev APT Stable bind-9-20 APT -S bind-9-20-sub APT Development bind-9-21 RPM package names Package Description isc-bind Meta-package that pulls in all the ...""
+**CVE:** CVE-2026-114015, CVE-2026-145459, CVE-2026-145443
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69625
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-83650
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Trust levels for RRsets in BIND cache"</title><link>https://kb.isc.org/docs/aa-01534</link><description>""Introduction When a BIND resolver receives answers from authoritative servers it must determine whether to accept them, whether to cache them and whether to use them when sending responses to client queries. In some cases, more than one answer may be available and BIND must determine which is preferred, replacing cached data with more trustworthy information. In making these determinations, BIND uses a modified version of the hierarchy of trust levels originally defined in RFC 2181, section 5.4. ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND package names"</title><link>https://kb.isc.org/docs/bind-package-names</link><description>""For ISC BIND, the naming conventions used for packages, repositories, and distribution servers can vary by platform and distribution channel. People working with multiple platforms may find the following tables useful. Subscriber repository names Format Variant Repository name RPM Stable bind RPM -S bind-9-20-sub RPM Development bind-dev APT Stable bind-9-20 APT -S bind-9-20-sub APT Development bind-9-21 RPM package names Package Description isc-bind Meta-package that pulls in all the ...""
 
 **CVE:** 
 **CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620</link><description>""Updated an acknowledgement. This is an informational change only.""
 
 **CVE:** CVE-2026-69620
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-72940
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products(Severity: CRITICAL)"</title><link>https://security.paloaltonetworks.com/CVE-2026-109618</link><description>""""
-
-**CVE:** CVE-2026-109618, CVE-2026-109619
-**CVSS Score:** </description><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-85814
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Sequoia 15.8.5"</title><link>https://support.apple.com/en-us/150287</link><description>""
-
-**CVE:** CVE-2026-114015
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-62703
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69896
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2025-32802: Insecure handling of file paths allows multiple local attacks"</title><link>https://kb.isc.org/docs/cve-2025-32802</link><description>""CVE: CVE-2025-32802 Title: Insecure handling of file paths allows multiple local attacks Document version: 2.0 Posting date: 28 May 2025 Program impacted: Kea Versions affected: Kea 2.4.0 -&gt; 2.4.1 2.6.0 -&gt; 2.6.2 2.7.0 -&gt; 2.7.8 (Versions prior to 2.4.0 were not assessed.) End-of-life versions are likely also affected but have not been tested. Severity: Medium Exploitable: Locally Description: Kea configuration and API directives can be used to overwrite arbitrary files, subject to permissions g ...""
-
-**CVE:** CVE-2025-32802
-**CVSS Score:** 6.1</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69301
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-94300: Concurrent GSS-TSIG messages corrupt memory"</title><link>https://kb.isc.org/docs/cve-2026-94300</link><description>""CVE: CVE-2026-94300 Title: Concurrent GSS-TSIG messages corrupt memory Document version: 2.0 Posting date: 21 October 2026 Program impacted: BIND 9 Versions affected: BIND 9.11.0 -&gt; 9.18.50 9.20.0 -&gt; 9.20.29 9.21.0 -&gt; 9.21.26 BIND Supported Preview Edition 9.11.3-S1 -&gt; 9.18.50-S1 9.20.9-S1 -&gt; 9.20.29-S1 Severity: High Exploitable: Remotely Description: Replaying GSS-TSIG signed UDP messages can result in memory corruption in named. An attacker who can capture a previously signed UDP message ...""
-
-**CVE:** CVE-2026-94300
-**CVSS Score:** 8.1</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2025-32801: Loading a malicious hook library can lead to local privilege escalation"</title><link>https://kb.isc.org/docs/cve-2025-32801</link><description>""CVE: CVE-2025-32801 Title: Loading a malicious hook library can lead to local privilege escalation Document version: 2.0 Posting date: 28 May 2025 Program impacted: Kea Versions affected: Kea 2.4.0 -&gt; 2.4.1 2.6.0 -&gt; 2.6.2 2.7.0 -&gt; 2.7.8 (Versions prior to 2.4.0 were not assessed.) End-of-life versions are likely also affected but have not been tested. Severity: High Exploitable: Locally Description: Kea configuration and API directives can be used to load a malicious hook library. Many common ...""
-
-**CVE:** CVE-2025-32801
-**CVSS Score:** 7.8</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"SCL and BIND - Software Collections"</title><link>https://kb.isc.org/docs/bind-rpm-scl</link><description>""Introduction ISC provides RPM packages of BIND built for Red Hat Enterprise Linux (RHEL). These RPMs are built in accordance with the Software Collections (SCL) standard. This means the files are in different locations than one might expect on a "vanilla" Unix/Linux system. SCL is a standard for software packaging used with RHEL and derivatives. For a time, SCL was promoted by Red Hat Inc as the preferred way for independent software vendors to package their software for RHEL. SCL has the ad ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69618
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-56172
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-72982
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69270
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-96921
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69532
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Microsoft IIS / ASP.NET Vulnerabilities"</title><link>https://trust.barracuda.com/security/cve-2026-142748-NemesIIS</link><description>""
-
-**CVE:** CVE-2026-145705, CVE-2026-105519, CVE-2026-142748
-**CVSS Score:** 9.8</description><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iPadOS 26.7.5"</title><link>https://support.apple.com/en-us/150282</link><description>""
-
-**CVE:** CVE-2026-114015
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Trust levels for RRsets in BIND cache"</title><link>https://kb.isc.org/docs/aa-01534</link><description>""Introduction When a BIND resolver receives answers from authoritative servers it must determine whether to accept them, whether to cache them and whether to use them when sending responses to client queries. In some cases, more than one answer may be available and BIND must determine which is preferred, replacing cached data with more trustworthy information. In making these determinations, BIND uses a modified version of the hierarchy of trust levels originally defined in RFC 2181, section 5.4. ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND subscriber setup for RPM platforms"</title><link>https://kb.isc.org/docs/bind-subscriber-rpm</link><description>""ISC support subscribers can follow this procedure to set-up their servers to automatically install and update BIND software on their RPM-based systems (Red Hat Enterprise Linux and derivatives). The procedure for deb/APT-based systems (Debian, Ubuntu) is slightly different. Support subscribers only These private repositories are available only to ISC support subscribers (paying customers). Public repositories are also available for operators without a subscription agreement. Overview Obtain ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-83634
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69625
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"When should I update BIND?"</title><link>https://kb.isc.org/docs/when-update-bind</link><description>""Summary Minor releases: When a new minor version is released, update as soon as practically possible These are updates within the major branch you are running, like 9.20.21 to 9.20.22 (or 9.20.31) Major branches: Deploy after more careful review and testing Deploy well before the old major branch reaches End-of-Life (EOL) These are updates to a new stable or development branch; like 9.20 to 9.22 Do I really need to upgrade with every minor release? ISC strongly recommends everyone update wi ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69470
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155252
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155242
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)"</title><link>https://security.paloaltonetworks.com/CVE-2026-0340</link><description>""""
-
-**CVE:** CVE-2026-0340
-**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"HPESBNW05208 rev.1 - PHP Vulnerabilities Impact on HPE Networking Products"</title><link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05208en_us&amp;docLocale=en_US</link><description>""HPESBNW05208 rev.1 - PHP Vulnerabilities Impact on HPE Networking Products""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-71352
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69314
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-19666: Use-after-free in query_addnoqnameproof() via the DNS64 filter64 path"</title><link>https://kb.isc.org/docs/cve-2026-19666</link><description>""CVE: CVE-2026-19666 Title: Use-after-free in query_addnoqnameproof() via the DNS64 filter64 path Document version: 2.0 Posting date: 16 September 2026 Program impacted: BIND 9 Versions affected: BIND 9.11.0 -&gt; 9.18.50 9.20.0 -&gt; 9.20.27 9.21.0 -&gt; 9.21.25 BIND Supported Preview Edition 9.11.3-S1 -&gt; 9.18.50-S1 9.20.9-S1 -&gt; 9.20.27-S1 Severity: High Exploitable: Remotely Description: On a resolver configured to use dns64, if an applicable answer from the authoritative server is malformed in a sp ...""
-
-**CVE:** CVE-2026-19666
-**CVSS Score:** 7.5</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69447
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-71334
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69342
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-85829
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)"</title><link>https://security.paloaltonetworks.com/CVE-2026-111497</link><description>""""
-
-**CVE:** CVE-2026-111497
-**CVSS Score:** </description><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Why use ISC packages?"</title><link>https://kb.isc.org/docs/why-isc-packages</link><description>""Since ISC software is open source, many operating systems projects package ISC software as part of their software distribution. However, ISC also offers our own packagings of our software, including public distribution and package repositories. We feel these packages offer some unique advantages over that shipped with the distribution, detailed below. We do not argue one way is always right — choice is good, and the choice is up to you. Benefits for all For subscribers and non-customers alike, ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69577
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69582
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119856 Win32k Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-119856
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-83685
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155257
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"HPESBHF05206 rev.1 - HPE Cray EX Supercomputers, NVIDIA GB200/GB300 NVL72 by HP Remote Code Execution Vulnerability"</title><link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05206en_us&amp;docLocale=en_US</link><description>""HPESBHF05206 rev.1 - HPE Cray EX Supercomputers, NVIDIA GB200/GB300 NVL72 by HP Remote Code Execution Vulnerability""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-122505
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69591
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-88134
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-84018
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69617
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69331
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-70054
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"HPESBHF05205 rev.1 - HPE Integrated Lights-Out 6 (iLO 6), and HPE Integrated Lights-Out 5 (iLO 5) Using IPMI, Authentication Bypass Vulnerability"</title><link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05205en_us&amp;docLocale=en_US</link><description>""HPESBHF05205 rev.1 - HPE Integrated Lights-Out 6 (iLO 6), and HPE Integrated Lights-Out 5 (iLO 5) Using IPMI, Authentication Bypass Vulnerability""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Obtaining download access tokens"</title><link>https://kb.isc.org/docs/download-tokens</link><description>""Background ISC support subscribers get several benefits, including early access to security fixes. These resources are stored behind URLs protected with customer-specific access tokens. When accessing these resources, you need to substitute your access token in the download URLs. More information on this process is provided in the download instructions for individual products. Procedure Log in to your account on the ISC support portal at https://support.isc.org/ Click Customer Info in the me ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-70583
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-85365
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155256
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69572
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-119872
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-72934
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155250
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69372 Windows Network File System Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69372
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-62695
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-88115
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Using Official ISC Packages for Kea"</title><link>https://kb.isc.org/docs/isc-kea-packages</link><description>""Overview ISC provides binary packages and the corresponding source code for Kea DHCP hosted on Cloudsmith. Packages and source code tarballs are provided for every release. Thank you to Cloudsmith! The repository for Kea open source packages is provided by Cloudsmith at no cost, as a community service for non-profit open source projects. The open source packages in the current release provide the base Kea software and the following hook libraries: BOOTP Classification Commands DDNS Tuning Fle ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-50451
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-59127
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-70252
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155255
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)"</title><link>https://security.paloaltonetworks.com/CVE-2026-0332</link><description>""""
-
-**CVE:** CVE-2026-0332
-**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-83895
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-105537
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155248
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)"</title><link>https://security.paloaltonetworks.com/CVE-2026-0339</link><description>""""
-
-**CVE:** CVE-2026-0339
-**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-122920
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155251
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-62748
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND branches"</title><link>https://kb.isc.org/docs/bind-branches</link><description>""As with most software, each release of BIND is given a version number to identify it. The version is independent of the edition and package format. The open source edition is available in stable and development branches. Both the stable and the development branch see packages built in a variety of formats. Branches and major versions BIND versions are engineered and released within a release branch. Each branch is assigned a major version number. For example, 9.18, 9.19, 9.20, and 9.21 are a ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-61939
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-83650
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND editions"</title><link>https://kb.isc.org/docs/bind-editions</link><description>""BIND is available in two editions: The open source edition, and the -S edition. The -S edition has additional features not available as open source. Edition is independent of branch and package format. The open source edition is available in stable and development branches. Both editions are available in a variety of package formats. Open source edition BIND is open source software. The source code that is used to build BIND is freely available. Anyone can obtain it and modify it and share ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-62688
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69918
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155247
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69875
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-153241
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND subscriber setup for deb/APT platforms"</title><link>https://kb.isc.org/docs/bind-subscriber-apt</link><description>""ISC support subscribers can follow this procedure to set-up their servers to automatically install and update BIND software on their APT-based systems (Debian, Ubuntu). The procedure for RPM-based systems (Red Hat Enterprise Linux and derivatives) is slightly different. Support subscribers only These private repositories are available only to ISC support subscribers (paying customers). Public repositories are also available for operators without a subscription agreement. This replaces distrib ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69510
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-83904
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-96321
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-61359 Windows Storage Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61359</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-61359
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Infinite loop and memory exhaustion in `base64EncodeWrapMB()` when untrusted header text is encoded with an ISO-2022 / JIS-family `CharSet`"</title><link>https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-p23h-7qxh-jj2j</link><description>""
-
-**CVE:** 
-**CVSS Score:** 5.9</description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-85318
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70127 WindowsDomain Name Service Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-70127
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-155244
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70167 WindowsDomain Name Service Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-70167
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-70584
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Microsoft Edge Security Updates"</title><link>https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security#december-21st-2026</link><description>"Microsoft released the latest Microsoft Edge for Stable (Version 159.0.4402.78) which incorporates the latest Security Updates of the Chromium project. For more information, see the Security Update Guide."
-
-**CVE:** CVE-2026-66310, CVE-2025-62223, CVE-2025-47963, CVE-2022-23258, CVE-2025-21399, CVE-2026-66311, CVE-2024-21326, CVE-2023-38173, CVE-2021-36929, CVE-2021-21224, CVE-2026-40416, CVE-2024-30055, CVE-2024-5274, CVE-2023-36562, CVE-2022-3723, CVE-2025-47964, CVE-2026-45495, CVE-2026-0385, CVE-2021-36928, CVE-2024-26196, CVE-2022-1096, CVE-2024-26247, CVE-2023-29350, CVE-2025-26643, CVE-2023-36022, CVE-2026-41107, CVE-2025-21185, CVE-2023-36026, CVE-2024-20675, CVE-2023-36735, CVE-2023-29345, CVE-2022-26895, CVE-2022-21930, CVE-2025-21404, CVE-2026-66321, CVE-2025-21401, CVE-2025-21253, CVE-2024-29057, CVE-2022-26894, CVE-2026-66316, CVE-2021-38641, CVE-2022-2294, CVE-2023-35392, CVE-2026-3909, CVE-2024-43578, CVE-2021-38642, CVE-2026-2441, CVE-2021-26436, CVE-2021-33741, CVE-2024-2883, CVE-2023-36878, CVE-2022-35796, CVE-2022-2856, CVE-2025-29834, CVE-2021-30632, CVE-2026-33118, CVE-2021-30633, CVE-2026-85046, CVE-2024-41879, CVE-2022-30192, CVE-2023-4863, CVE-2021-36931, CVE-2026-66326, CVE-2025-4664, CVE-2025-10585, CVE-2024-29049, CVE-2021-37975, CVE-2022-29144, CVE-2021-43220, CVE-2022-33680, CVE-2023-2033, CVE-2024-43579, CVE-2021-30551, CVE-2021-21220, CVE-2025-21342, CVE-2022-26908, CVE-2021-30554, CVE-2024-38219, CVE-2024-39379, CVE-2022-23263, CVE-2024-49025, CVE-2026-66324, CVE-2024-38208, CVE-2022-29146, CVE-2022-21954, CVE-2023-2136, CVE-2024-49041, CVE-2023-38157, CVE-2022-24475, CVE-2024-30057, CVE-2026-66315, CVE-2024-30056, CVE-2024-29986, CVE-2026-11645, CVE-2024-38218, CVE-2021-43221, CVE-2026-0102, CVE-2023-35618, CVE-2022-29147, CVE-2023-21795, CVE-2023-21796, CVE-2023-36887, CVE-2022-24523, CVE-2023-36029, CVE-2026-65802, CVE-2024-20721, CVE-2025-49713, CVE-2023-36559, CVE-2023-36883, CVE-2026-85892, CVE-2024-26192, CVE-2023-28286, CVE-2024-43489, CVE-2024-21382, CVE-2024-43595, CVE-2023-3079, CVE-2024-38207, CVE-2024-38222, CVE-2021-38000, CVE-2020-16009, CVE-2024-4671, CVE-2024-21423, CVE-2022-4135, CVE-2023-33143, CVE-2025-6558, CVE-2024-38103, CVE-2025-21279, CVE-2021-31937, CVE-2024-38093, CVE-2024-21336, CVE-2023-28261, CVE-2022-33636, CVE-2020-6418, CVE-2024-26163, CVE-2023-21775, CVE-2021-21206, CVE-2021-36930, CVE-2021-37976, CVE-2024-38082, CVE-2022-23262, CVE-2026-42838, CVE-2025-29796, CVE-2023-36727, CVE-2023-28284, CVE-2023-21794, CVE-2023-23374, CVE-2026-66323, CVE-2021-30563, CVE-2022-26899, CVE-2023-38174, CVE-2026-66317, CVE-2023-38158, CVE-2025-13223, CVE-2022-21931, CVE-2024-4761, CVE-2025-21408, CVE-2026-66798, CVE-2023-28301, CVE-2021-42308, CVE-2022-26905, CVE-2022-30128, CVE-2021-21166, CVE-2023-29334, CVE-2020-16017, CVE-2025-21283, CVE-2022-23264, CVE-2022-26912, CVE-2024-21383, CVE-2024-43580, CVE-2026-45492, CVE-2023-36008, CVE-2023-36888, CVE-2022-33649, CVE-2021-38669, CVE-2022-33639, CVE-2021-24113, CVE-2023-44323, CVE-2026-5281, CVE-2024-21399, CVE-2022-30127, CVE-2024-49023, CVE-2023-5217, CVE-2026-125350, CVE-2022-44708, CVE-2023-36024, CVE-2023-29354, CVE-2023-0941, CVE-2024-20709, CVE-2024-26167, CVE-2024-43472, CVE-2025-5419, CVE-2025-47182, CVE-2024-38083, CVE-2025-29825, CVE-2023-6345, CVE-2026-72984, CVE-2022-23261, CVE-2026-21223, CVE-2024-30058, CVE-2024-38156, CVE-2022-33638, CVE-2022-3075, CVE-2020-16013, CVE-2026-26133, CVE-2025-60711, CVE-2026-72970, CVE-2023-38187, CVE-2024-43566, CVE-2023-33145, CVE-2020-15999, CVE-2021-4102, CVE-2022-4262, CVE-2024-0519, CVE-2025-29795, CVE-2024-43587, CVE-2024-29987, CVE-2021-34475, CVE-2026-66318, CVE-2022-0609, CVE-2024-4947, CVE-2026-66314, CVE-2020-1195, CVE-2026-66312, CVE-2024-7965, CVE-2021-34506, CVE-2025-25000, CVE-2023-36027, CVE-2022-26909, CVE-2022-41035, CVE-2025-21262, CVE-2024-21337, CVE-2026-87491, CVE-2022-26900, CVE-2024-26188, CVE-2021-26439, CVE-2021-21193, CVE-2026-66313, CVE-2024-29991, CVE-2022-21929, CVE-2023-36787, CVE-2025-24201, CVE-2024-21388, CVE-2021-38003, CVE-2022-22021, CVE-2023-36880, CVE-2026-33119, CVE-2022-41115, CVE-2024-38210, CVE-2022-44688, CVE-2026-45494, CVE-2023-7024, CVE-2021-31982, CVE-2024-38221, CVE-2023-21719, CVE-2024-49054, CVE-2026-62904, CVE-2023-36034, CVE-2024-7971, CVE-2024-29981, CVE-2023-21720, CVE-2021-21148, CVE-2024-43496, CVE-2024-43596, CVE-2023-36741, CVE-2023-24935, CVE-2022-1364, CVE-2021-37973, CVE-2026-66322, CVE-2025-47967, CVE-2024-21387, CVE-2024-26246, CVE-2026-70341, CVE-2022-26891, CVE-2026-58616, CVE-2025-2783, CVE-2026-3910, CVE-2022-38012, CVE-2026-65804, CVE-2026-66325, CVE-2025-6554, CVE-2025-21267, CVE-2025-53791, CVE-2022-21970, CVE-2024-38209, CVE-2020-1341, CVE-2023-36014, CVE-2024-21385, CVE-2025-47181, CVE-2024-43577
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69898
-**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69266
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-50485
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
-
-**CVE:** CVE-2026-153237
-**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-50453
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-69283
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Which version of BIND do I want?"</title><link>https://kb.isc.org/docs/aa-01540</link><description>""Bottom line, up front Proceed to ISC Packages for BIND 9 and pick the most suitable distribution channel for your scenario. The usual recommendation Different environments will have different needs, so there is no single "best" choice for everyone. That said, ISC most often recommends: The open source edition The latest stable branch (currently 9.20) Pre-built (binary) packages, built and distributed by ISC Keep current with the latest minor release, every month The details Why use ISC packa ...""
-
-**CVE:** 
-**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-65787
-**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333</link><description>""Updated an acknowledgement. This is an informational change only.""
-
-**CVE:** CVE-2026-50333
 **CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Sonoma 14.8.10"</title><link>https://support.apple.com/en-us/150288</link><description>""
 
 **CVE:** CVE-2026-114015
-**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-70583
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)"</title><link>https://security.paloaltonetworks.com/CVE-2026-111497</link><description>""""
+
+**CVE:** CVE-2026-111497
+**CVSS Score:** </description><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iPadOS 26.7.5"</title><link>https://support.apple.com/en-us/150282</link><description>""
+
+**CVE:** CVE-2026-114015
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iPadOS 17.7.12"</title><link>https://support.apple.com/en-us/150284</link><description>""
+
+**CVE:** CVE-2026-114015
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Which version of BIND do I want?"</title><link>https://kb.isc.org/docs/aa-01540</link><description>""Bottom line, up front Proceed to ISC Packages for BIND 9 and pick the most suitable distribution channel for your scenario. The usual recommendation Different environments will have different needs, so there is no single "best" choice for everyone. That said, ISC most often recommends: The open source edition The latest stable branch (currently 9.20) Pre-built (binary) packages, built and distributed by ISC Keep current with the latest minor release, every month The details Why use ISC packa ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-85318
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-96016
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-83904
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-72934
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"HPESBHF05205 rev.1 - HPE Integrated Lights-Out 6 (iLO 6), and HPE Integrated Lights-Out 5 (iLO 5) Using IPMI, Authentication Bypass Vulnerability"</title><link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05205en_us&amp;docLocale=en_US</link><description>""HPESBHF05205 rev.1 - HPE Integrated Lights-Out 6 (iLO 6), and HPE Integrated Lights-Out 5 (iLO 5) Using IPMI, Authentication Bypass Vulnerability""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-50451
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-141908
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Golden Gate 27.3.1"</title><link>https://support.apple.com/en-us/150285</link><description>""
+
+**CVE:** CVE-2026-114015, CVE-2026-145443
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND subscriber setup for RPM platforms"</title><link>https://kb.isc.org/docs/bind-subscriber-rpm</link><description>""ISC support subscribers can follow this procedure to set-up their servers to automatically install and update BIND software on their RPM-based systems (Red Hat Enterprise Linux and derivatives). The procedure for deb/APT-based systems (Debian, Ubuntu) is slightly different. Support subscribers only These private repositories are available only to ISC support subscribers (paying customers). Public repositories are also available for operators without a subscription agreement. Overview Obtain ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-76163: named aborts on a TKEY query when the user configuration has no global options statement"</title><link>https://kb.isc.org/docs/cve-2026-76163</link><description>""CVE: CVE-2026-76163 Title: named aborts on a TKEY query when the user configuration has no global options statement Document version: 2.0 Posting date: 16 September 2026 Program impacted: BIND 9 Versions affected: BIND 9.20.0 -&gt; 9.20.27 9.21.0 -&gt; 9.21.25 BIND Supported Preview Edition 9.20.9-S1 -&gt; 9.20.27-S1 Severity: High Exploitable: Remotely Description: If BIND is loaded with a named.conf file that contains no global options block, an attacker can send a query of QTYPE TKEY which may cau ...""
+
+**CVE:** CVE-2026-76163
+**CVSS Score:** 7.5</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-70252
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69898
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155257
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62703
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70167 WindowsDomain Name Service Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-70167
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products(Severity: CRITICAL)"</title><link>https://security.paloaltonetworks.com/CVE-2026-109618</link><description>""""
+
+**CVE:** CVE-2026-109618, CVE-2026-109619
+**CVSS Score:** </description><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND package formats"</title><link>https://kb.isc.org/docs/bind-package-formats</link><description>""ISC offers our BIND releases in several different package formats. The package format is independent of the edition and branch. Both editions, and all current branches, see packages built in a variety of formats. Pre-built binary packages The most common form of software distribution in today's world is with pre-built packages (also called binary packages). Such packages are easier to install and consistent across all deployments, but must be built separately for each host platform. ISC provid ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69720
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155250
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-142746
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69331
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Vulnerabilities in nginx Affecting Cisco Products: November 2026"</title><link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</link><description>""
+
+**CVE:** CVE-2026-113425, CVE-2026-123007, CVE-2026-123634, CVE-2026-121810, CVE-2026-123633
+**CVSS Score:** 8.1</description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-85834
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69368
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-108403
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-83830
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-85809
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"macOS Sequoia 15.8.5"</title><link>https://support.apple.com/en-us/150287</link><description>""
+
+**CVE:** CVE-2026-114015
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"SCL and BIND - Software Collections"</title><link>https://kb.isc.org/docs/bind-rpm-scl</link><description>""Introduction ISC provides RPM packages of BIND built for Red Hat Enterprise Linux (RHEL). These RPMs are built in accordance with the Software Collections (SCL) standard. This means the files are in different locations than one might expect on a "vanilla" Unix/Linux system. SCL is a standard for software packaging used with RHEL and derivatives. For a time, SCL was promoted by Red Hat Inc as the preferred way for independent software vendors to package their software for RHEL. SCL has the ad ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69617
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-50333
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"HPESBNW05208 rev.1 - PHP Vulnerabilities Impact on HPE Networking Products"</title><link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05208en_us&amp;docLocale=en_US</link><description>""HPESBNW05208 rev.1 - PHP Vulnerabilities Impact on HPE Networking Products""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Using Official ISC Packages for Kea"</title><link>https://kb.isc.org/docs/isc-kea-packages</link><description>""Overview ISC provides binary packages and the corresponding source code for Kea DHCP hosted on Cloudsmith. Packages and source code tarballs are provided for every release. Thank you to Cloudsmith! The repository for Kea open source packages is provided by Cloudsmith at no cost, as a community service for non-profit open source projects. The open source packages in the current release provide the base Kea software and the following hook libraries: BOOTP Classification Commands DDNS Tuning Fle ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69386
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-94300: Concurrent GSS-TSIG messages corrupt memory"</title><link>https://kb.isc.org/docs/cve-2026-94300</link><description>""CVE: CVE-2026-94300 Title: Concurrent GSS-TSIG messages corrupt memory Document version: 2.0 Posting date: 21 October 2026 Program impacted: BIND 9 Versions affected: BIND 9.11.0 -&gt; 9.18.50 9.20.0 -&gt; 9.20.29 9.21.0 -&gt; 9.21.26 BIND Supported Preview Edition 9.11.3-S1 -&gt; 9.18.50-S1 9.20.9-S1 -&gt; 9.20.29-S1 Severity: High Exploitable: Remotely Description: Replaying GSS-TSIG signed UDP messages can result in memory corruption in named. An attacker who can capture a previously signed UDP message ...""
+
+**CVE:** CVE-2026-94300
+**CVSS Score:** 8.1</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-54115
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69572
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-105537
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)"</title><link>https://security.paloaltonetworks.com/CVE-2026-0332</link><description>""""
+
+**CVE:** CVE-2026-0332
+**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-50453
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-87709
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-65787
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242</link><description>""This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.""
+
+**CVE:** CVE-2026-155242
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-122505
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-96921
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119825 Win32k Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-119825
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2025-32801: Loading a malicious hook library can lead to local privilege escalation"</title><link>https://kb.isc.org/docs/cve-2025-32801</link><description>""CVE: CVE-2025-32801 Title: Loading a malicious hook library can lead to local privilege escalation Document version: 2.0 Posting date: 28 May 2025 Program impacted: Kea Versions affected: Kea 2.4.0 -&gt; 2.4.1 2.6.0 -&gt; 2.6.2 2.7.0 -&gt; 2.7.8 (Versions prior to 2.4.0 were not assessed.) End-of-life versions are likely also affected but have not been tested. Severity: High Exploitable: Locally Description: Kea configuration and API directives can be used to load a malicious hook library. Many common ...""
+
+**CVE:** CVE-2025-32801
+**CVSS Score:** 7.8</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119856 Win32k Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-119856
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-61359 Windows Storage Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61359</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-61359
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-122560
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69896
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)"</title><link>https://security.paloaltonetworks.com/CVE-2026-0339</link><description>""""
+
+**CVE:** CVE-2026-0339
+**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2018-8256
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-96321
+**CVSS Score:** </description><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2025-32802: Insecure handling of file paths allows multiple local attacks"</title><link>https://kb.isc.org/docs/cve-2025-32802</link><description>""CVE: CVE-2025-32802 Title: Insecure handling of file paths allows multiple local attacks Document version: 2.0 Posting date: 28 May 2025 Program impacted: Kea Versions affected: Kea 2.4.0 -&gt; 2.4.1 2.6.0 -&gt; 2.6.2 2.7.0 -&gt; 2.7.8 (Versions prior to 2.4.0 were not assessed.) End-of-life versions are likely also affected but have not been tested. Severity: Medium Exploitable: Locally Description: Kea configuration and API directives can be used to overwrite arbitrary files, subject to permissions g ...""
+
+**CVE:** CVE-2025-32802
+**CVSS Score:** 6.1</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-69270
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"Migrating from OpenDNSSEC to BIND 9"</title><link>https://kb.isc.org/docs/migrating-from-opendnssec-to-bind-9</link><description>""With OpenDNSSEC reaching End-of-Life, this article aims to help with the transition to BIND 9 for those who wish to do so. In BIND 9, you can configure a DNSSEC Key and Signing Policy (KASP), allowing you to specify all DNSSEC signing behavior in one place. This is the same approach as with OpenDNSSEC. Migrating should be relatively straightforward. It consists of the following steps: updating your configuration, putting the OpenDNSSEC settings into named.conf importing keys, generating key fil ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"iOS 18.7.13 and iPadOS 18.7.13"</title><link>https://support.apple.com/en-us/150283</link><description>""
+
+**CVE:** CVE-2026-114015
+**CVSS Score:** </description><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62688
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62801
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-19666: Use-after-free in query_addnoqnameproof() via the DNS64 filter64 path"</title><link>https://kb.isc.org/docs/cve-2026-19666</link><description>""CVE: CVE-2026-19666 Title: Use-after-free in query_addnoqnameproof() via the DNS64 filter64 path Document version: 2.0 Posting date: 16 September 2026 Program impacted: BIND 9 Versions affected: BIND 9.11.0 -&gt; 9.18.50 9.20.0 -&gt; 9.20.27 9.21.0 -&gt; 9.21.25 BIND Supported Preview Edition 9.11.3-S1 -&gt; 9.18.50-S1 9.20.9-S1 -&gt; 9.20.27-S1 Severity: High Exploitable: Remotely Description: On a resolver configured to use dns64, if an applicable answer from the authoritative server is malformed in a sp ...""
+
+**CVE:** CVE-2026-19666
+**CVSS Score:** 7.5</description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"BIND branches"</title><link>https://kb.isc.org/docs/bind-branches</link><description>""As with most software, each release of BIND is given a version number to identify it. The version is independent of the edition and package format. The open source edition is available in stable and development branches. Both the stable and the development branch see packages built in a variety of formats. Branches and major versions BIND versions are engineered and released within a release branch. Each branch is assigned a major version number. For example, 9.18, 9.19, 9.20, and 9.21 are a ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62701
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-85829
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-119872
+**CVSS Score:** </description><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-59127
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-70584
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62748
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-111294
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)"</title><link>https://security.paloaltonetworks.com/CVE-2026-0340</link><description>""""
+
+**CVE:** CVE-2026-0340
+**CVSS Score:** </description><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-62695
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability"</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829</link><description>""Updated an acknowledgement. This is an informational change only.""
+
+**CVE:** CVE-2026-119829
+**CVSS Score:** </description><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate></item><item><title>"When should I update BIND?"</title><link>https://kb.isc.org/docs/when-update-bind</link><description>""Summary Minor releases: When a new minor version is released, update as soon as practically possible These are updates within the major branch you are running, like 9.20.21 to 9.20.22 (or 9.20.31) Major branches: Deploy after more careful review and testing Deploy well before the old major branch reaches End-of-Life (EOL) These are updates to a new stable or development branch; like 9.20 to 9.22 Do I really need to upgrade with every minor release? ISC strongly recommends everyone update wi ...""
+
+**CVE:** 
+**CVSS Score:** </description><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
